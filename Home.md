@@ -1,1 +1,1 @@
-[[User's Guide - Japanese|users_guide_jpn]］ 【Original】
+[User's Guide - Japanese](users_guide_jpn) 【Original】
